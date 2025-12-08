@@ -379,7 +379,7 @@
           {
             "id": "11001",
             "iconName": "insert_chart",
-            "text": "ผลการองคัดกรอง QC",
+            "text": "ผลการคัดกรอง QC",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiYTA1MWQwNWYtZTE1NS00MmZkLWFmOTktZGY5ZGJiODgyYmRjIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
