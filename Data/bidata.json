@@ -372,12 +372,29 @@
       {
         "id": "11000",
         "iconName": "bookmarks",
-        "text": "ติดตามงานด้านอื่นๆ",
+        "text": "ฝ่ายงานคัดกรอง",
         "url": "",
         "permissions": [],
         "items": [
           {
             "id": "11001",
+            "iconName": "insert_chart",
+            "text": "ผลการองคัดกรอง QC",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiYTA1MWQwNWYtZTE1NS00MmZkLWFmOTktZGY5ZGJiODgyYmRjIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "permissions": [],
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "11100",
+        "iconName": "bookmarks",
+        "text": "ติดตามงานด้านอื่นๆ",
+        "url": "",
+        "permissions": [],
+        "items": [
+          {
+            "id": "11101",
             "iconName": "insert_chart",
             "text": "ผล Login Line OA",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMTM1ZmVhZWQtZjgzNC00NWRiLWI1NWEtYjNmMzA3N2MxZTAxIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -385,7 +402,7 @@
             "items": []
           },
           {
-            "id": "11002",
+            "id": "11102",
             "iconName": "insert_chart",
             "text": "ผลการเปลี่ยนแปลงแผน",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiOGU0Zjk5YWUtNTBlNC00YWQxLWIxOWItYjc1YWFjNzAxMGNkIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -393,7 +410,7 @@
             "items": []
           },
           {
-            "id": "11003",
+            "id": "11103",
             "iconName": "insert_chart",
             "text": "ผลงาน New App สาขาในพื้นที่",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMzM5NmE3OGYtMmEyOC00MzBiLTg4MTctN2M1ZGJmZjQzY2M5IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -401,7 +418,7 @@
             "items": []
           },
           {
-            "id": "11004",
+            "id": "11104",
             "iconName": "insert_chart",
             "text": "ติดตามการเพิ่มข้อมูลผู้ขับขี่",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMWRmY2MxZWEtMjdmYi00YzhjLTk2NjAtYzQyYjY5YzcyMjIzIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -902,33 +919,6 @@
   {
     "id": "13000",
     "iconName": "groups",
-    "text": "ฝ่ายงานกองหลัง",
-    "url": "",
-    "permissions": [
-      "powerbi_api:group5"
-    ],
-    "items": [
-      {
-        "id": "13100",
-        "iconName": "insert_chart",
-        "text": "LossClaim PH",
-        "url": "https://app.powerbi.com/reportEmbed?reportId=b0c837f0-6b8f-48e5-9dba-c39a9b9aa16d&autoAuth=true&ctid=2b5aa58e-043c-4caf-99ad-eaada2ef7def",
-        "permissions": [],
-        "items": []
-      },
-      {
-        "id": "13200",
-        "iconName": "insert_chart",
-        "text": "Overview Premium",
-        "url": "https://app.powerbi.com/reportEmbed?reportId=10c6bb13-43f3-4ba2-b26a-83485df15f6c&autoAuth=true&ctid=2b5aa58e-043c-4caf-99ad-eaada2ef7def",
-        "permissions": [],
-        "items": []
-      }
-    ]
-  },
-  {
-    "id": "14000",
-    "iconName": "groups",
     "text": "ฝ่ายงาน Marketing Support",
     "url": "",
     "permissions": [
@@ -936,7 +926,7 @@
     ],
     "items": [
       {
-        "id": "14100",
+        "id": "13100",
         "iconName": "insert_chart",
         "text": "Claim PAs",
         "url": "https://app.powerbi.com/reportEmbed?reportId=17981aaf-b212-4c1a-a4c2-b9f7816b480a&autoAuth=true&ctid=2b5aa58e-043c-4caf-99ad-eaada2ef7def",
