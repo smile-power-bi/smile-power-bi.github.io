@@ -827,6 +827,14 @@
         "url": "https://app.powerbi.com/reportEmbed?reportId=ac4de28d-86d5-4a9d-8d9b-d72424be98c7&autoAuth=true&ctid=2b5aa58e-043c-4caf-99ad-eaada2ef7def",
         "permissions": [],
         "items": []
+      },
+      {
+        "id": "10200",
+        "iconName": "insert_chart",
+        "text": "Contract Hospital Cost",
+        "url": "https://app.powerbi.com/reportEmbed?reportId=588a9187-0155-41a2-bda0-48b0b8e0c66a&autoAuth=true&ctid=2b5aa58e-043c-4caf-99ad-eaada2ef7def",
+        "permissions": [],
+        "items": []
       }
     ]
   },
