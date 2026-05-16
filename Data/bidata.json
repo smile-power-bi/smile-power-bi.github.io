@@ -941,5 +941,24 @@
         "items": []
       }
     ]
+  },
+  {
+    "id": "14000",
+    "iconName": "groups",
+    "text": "ฝ่ายงาน Claim Motor",
+    "url": "",
+    "permissions": [
+      "powerbi_api:group11"
+    ],
+    "items": [
+      {
+        "id": "14100",
+        "iconName": "insert_chart",
+        "text": "Claim Motor",
+        "url": "https://app.powerbi.com/view?r=eyJrIjoiYjZmODBhY2UtZGRhYS00OTE4LTk5ZjktYmE4YjQwMWEyYTg1IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+        "permissions": [],
+        "items": []
+      }
+    ]
   }
 ]
