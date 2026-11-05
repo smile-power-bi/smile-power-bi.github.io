@@ -19,47 +19,47 @@
       {
         "id": "1100",
         "iconName": "bookmarks",
-        "text": "Ranking บุคคล",
+        "text": "New App",
         "url": "",
         "permissions": [],
         "items": [
           {
             "id": "1101",
             "iconName": "insert_chart",
-            "text": "New App บุคคล",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiODM5MjgzZDAtMWZiNi00ODA5LWJmM2MtYWE2MWU3NjI4ODQ5IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "New App ระดับบุคคล",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiMDc3MDliM2UtNzRjMy00MzA5LTliZDYtMzIxMDlkN2NlNmI2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           },
           {
             "id": "1102",
             "iconName": "insert_chart",
-            "text": "ผลงานและเบี้ยเติบโต บุคคล",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiNWQ1N2ViZTUtYjA4Zi00NTRjLTgxZDYtMmYzYWJmYzVlY2U5IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "New App ระดับทีม",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiYzFkOWMzMzctYzk1NC00NWQxLTgxYzEtMzViYWUzNjAwYzIzIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           },
           {
             "id": "1103",
             "iconName": "insert_chart",
-            "text": "การยกเลิก บุคคล",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiMDJiOGI1OTgtZTIwOS00MGJkLTlkYzctMGQ1MWNjYzkxNWQyIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "New App ระดับผู้จัดการ",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiM2M5ZjVhNTQtYzMyZS00OTlhLWFiMjYtZDg2NTg1NWI4NTY5IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           },
           {
             "id": "1104",
             "iconName": "insert_chart",
-            "text": "การหักเบี้ย บุคคล",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiODIwZjdlNTYtOTY5NS00NzJiLWI3ZGUtNWM5NjJmNGQ2Y2ZmIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "New App ระดับสาขา/พื้นที่",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiMGQxMzBjNmItZTAzNi00NmNkLTg5MTEtNzQ3MGExZDE3NjNjIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           },
           {
             "id": "1105",
             "iconName": "insert_chart",
-            "text": "Loss Ratio บุคคล",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiNTFmYzliOTUtOGZmMy00NDYyLTkxYTMtOGYyNGVmNjk1MjJlIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "New App ระดับภาค",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiNDJhYjg2NTctMjhiYi00MjhhLTk0ZDItZDRkMDM0ZjNlM2EyIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           }
@@ -68,47 +68,15 @@
       {
         "id": "1200",
         "iconName": "bookmarks",
-        "text": "Ranking พื้นที่บริการ",
+        "text": "บรรทุกขาย",
         "url": "",
         "permissions": [],
         "items": [
           {
             "id": "1201",
             "iconName": "insert_chart",
-            "text": "New App พื้นที่บริการ",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiMWUxNzYxMzktYzYyYS00OGFjLTk5NWEtNGZjZTFlNzY5OTA2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
-            "permissions": [],
-            "items": []
-          },
-          {
-            "id": "1202",
-            "iconName": "insert_chart",
-            "text": "ผลงานและเบี้ยเติบโต พื้นที่บริการ",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiODVlNTEyMjgtNTlmZC00OTEwLWIxZWEtMzFmOGQxMDUyZDI2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
-            "permissions": [],
-            "items": []
-          },
-          {
-            "id": "1203",
-            "iconName": "insert_chart",
-            "text": "การยกเลิก พื้นที่บริการ",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiYWEzMzRhZjktN2RmOS00MDY3LWFhYjktZWJiYWFmZjA4MGY0IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
-            "permissions": [],
-            "items": []
-          },
-          {
-            "id": "1204",
-            "iconName": "insert_chart",
-            "text": "การหักเบี้ย พื้นที่บริการ",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiNjQzOTA1NTgtZjVmNC00NzkwLWIwNDEtNTVhZWRiYmEzYTVhIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
-            "permissions": [],
-            "items": []
-          },
-          {
-            "id": "1205",
-            "iconName": "insert_chart",
-            "text": "Loss Ratio พื้นที่บริการ",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiZDNmZmRlM2QtZjg5Yy00NmIwLTk2MzMtZDkzMzI4Y2JjMmVmIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "New App บรรทุกขาย",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiYzgzZjAxNjctZDhmYS00ZTc5LWFjMjQtMGZjNDZhZmY3MzU1IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           }
@@ -117,47 +85,31 @@
       {
         "id": "1300",
         "iconName": "bookmarks",
-        "text": "Ranking สาขา",
+        "text": "จัดเก็บเบี้ย",
         "url": "",
         "permissions": [],
         "items": [
           {
             "id": "1301",
             "iconName": "insert_chart",
-            "text": "New App สาขา",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiMjQ3YmUxMDAtNGZhNC00YzQwLTg1NDYtNDI5ZjNiZWUyMDRmIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "จัดเก็บเบี้ย ระดับบุคคล",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiZTQ0NjQ4ZjItNWUyMi00ODJhLTkwZjItYWNlZWQxYTA0YzIxIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           },
           {
             "id": "1302",
             "iconName": "insert_chart",
-            "text": "ผลงานและเบี้ยเติบโต สาขา",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiYmJlNzNkNTItYzY5YS00YTU5LThhMWMtOTQ3MzBmMGU4MjAwIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "จัดเก็บเบี้ย ระดับสาขา/พื้นที่",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiZDBlM2E5MjctOTA1Mi00NmYyLWI4M2MtZjkyNjA0MTZlMTdlIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           },
           {
             "id": "1303",
             "iconName": "insert_chart",
-            "text": "การยกเลิก สาขา",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiN2VkNTRiNTQtZGUzYS00NzMwLThkMWUtNjE2NTc0ZmQ2OTg2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
-            "permissions": [],
-            "items": []
-          },
-          {
-            "id": "1304",
-            "iconName": "insert_chart",
-            "text": "การหักเบี้ย สาขา",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiYzU5NGRmYWYtYTY0Yi00MGMwLWFkYTgtYzdhNDZiZDkwMjRlIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
-            "permissions": [],
-            "items": []
-          },
-          {
-            "id": "1305",
-            "iconName": "insert_chart",
-            "text": "Loss Ratio สาขา",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiMmM4YmNjNmUtYWY4ZC00NjdmLThjZjMtNTBhNDU4MThkMWEwIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "สถิติการจัดเก็บเบี้ย",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiMDM5ZTU5OGEtNGJlYi00ZDliLTkwOGMtN2RjM2Q4ZmYzY2I2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           }
@@ -166,15 +118,23 @@
       {
         "id": "1400",
         "iconName": "bookmarks",
-        "text": "Ranking ผลงานรถ",
+        "text": "การยกเลิก",
         "url": "",
         "permissions": [],
         "items": [
           {
             "id": "1401",
             "iconName": "insert_chart",
-            "text": "ผลงานรถ",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiMDM1OGRjZGQtZTg0Mi00NmVkLThlMTUtZTk1NWUyZjFkODhlIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "ยกเลิก ระดับบุคคล",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiYjBhNDczMDAtMmZjMi00NzBkLWE0YTgtZWYwYTg0NjI0YmZmIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "permissions": [],
+            "items": []
+          },
+          {
+            "id": "1402",
+            "iconName": "insert_chart",
+            "text": "ยกเลิก ระดับพื้นที่/สาขา",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiMTNiNjI1MGMtNmVmNC00YmFkLTgwZWItYmEzZjg3YmI4MTU4IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           }
@@ -183,12 +143,45 @@
       {
         "id": "1500",
         "iconName": "bookmarks",
-        "text": "Monitor PA นักเรียน",
+        "text": "Loss Claim",
         "url": "",
         "permissions": [],
         "items": [
           {
             "id": "1501",
+            "iconName": "insert_chart",
+            "text": "Loss Claim ระดับบุคคล",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiNTFmYzliOTUtOGZmMy00NDYyLTkxYTMtOGYyNGVmNjk1MjJlIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "permissions": [],
+            "items": []
+          },
+          {
+            "id": "1502",
+            "iconName": "insert_chart",
+            "text": "Loss Claim ระดับพื้นที่",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiZDNmZmRlM2QtZjg5Yy00NmIwLTk2MzMtZDkzMzI4Y2JjMmVmIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "permissions": [],
+            "items": []
+          },
+          {
+            "id": "1503",
+            "iconName": "insert_chart",
+            "text": "Loss Claim ระดับสาขา",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiMmM4YmNjNmUtYWY4ZC00NjdmLThjZjMtNTBhNDU4MThkMWEwIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "permissions": [],
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "1600",
+        "iconName": "bookmarks",
+        "text": "Monitor PA นักเรียน",
+        "url": "",
+        "permissions": [],
+        "items": [
+          {
+            "id": "1601",
             "iconName": "insert_chart",
             "text": "โรงเรียนค้างต่อสัญญา PA 69",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMDgwMzg4YjUtNjc3My00YTQxLWJjMTAtMGQ5MzM3ODcyYzE5IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -196,7 +189,7 @@
             "items": []
           },
           {
-            "id": "1502",
+            "id": "1602",
             "iconName": "insert_chart",
             "text": "ผลงานแจ้งตกลง PA 69",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiNDEyOWQ0ZGUtMWExYy00MjRiLThjNzMtNzc1NDcxMjE3YzlkIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -204,7 +197,7 @@
             "items": []
           },
           {
-            "id": "1503",
+            "id": "1603",
             "iconName": "insert_chart",
             "text": "การจัดเก็บเบี้ยตามเป้า PA 69",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiNTg2YWQ4OGUtNjExYi00OTRlLWEyNWMtMTZhOTdjYjBkYzA4IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -212,7 +205,7 @@
             "items": []
           },
           {
-            "id": "1504",
+            "id": "1604",
             "iconName": "insert_chart",
             "text": "การจัดเก็บเบี้ย PA 69",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMGM0MGRkZTItZTE2NS00MDA1LTg4ODAtNTNlZTljN2IyY2IzIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -220,23 +213,15 @@
             "items": []
           },
           {
-            "id": "1505",
+            "id": "1605",
             "iconName": "insert_chart",
-            "text": "Loss Claim PA 68",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiMGVjMGU5YjAtNjBmYi00MzcwLWJjOTQtNDBkOTllZTRmZTFhIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+            "text": "Loss Claim PA",
+            "url": "https://app.powerbi.com/view?r=eyJrIjoiOGMyMjdkZDYtZDYyNS00MTllLTg1ZjEtZDk1MDZlZGQ5ZjY1IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
             "permissions": [],
             "items": []
           },
           {
-            "id": "1506",
-            "iconName": "insert_chart",
-            "text": "Loss Claim PA 69",
-            "url": "https://app.powerbi.com/view?r=eyJrIjoiNTg1OTZhZTctMTIyYS00MGJmLTk3NWMtYTUxYWQ0YmUzMjVkIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
-            "permissions": [],
-            "items": []
-          },
-          {
-            "id": "1507",
+            "id": "1606",
             "iconName": "insert_chart",
             "text": "ติดตามงานค้างขอความคุ้มครอง 69",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiNzUzMmRlNzktNTRmMy00ZjU2LWIwNjgtOTUxMDBmODZjMWM5IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -244,7 +229,7 @@
             "items": []
           },
           {
-            "id": "1508",
+            "id": "1607",
             "iconName": "insert_chart",
             "text": "ติดตามงานค้างขอออกกรมธรรม์ 69",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiNzAyZTlhZWEtOTNlNi00MDIxLWE4NTYtNzJiZjdmNDYxMmE2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -252,7 +237,7 @@
             "items": []
           },
           {
-            "id": "1509",
+            "id": "1608",
             "iconName": "insert_chart",
             "text": "นำเข้ารายชื่อ PA 69",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMjU3NTFkZWItNTIxNi00YjdkLTk1ZmItYzZlM2U3Mjk4ZTg4IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -260,7 +245,7 @@
             "items": []
           },
           {
-            "id": "15010",
+            "id": "1609",
             "iconName": "insert_chart",
             "text": "สถานะ App PA 69",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMDZhYjk0MDQtZjE3Ni00YjU2LWJiZjQtZjYyZjVmOTY4ZGZkIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -270,14 +255,14 @@
         ]
       },
       {
-        "id": "1600",
+        "id": "1700",
         "iconName": "bookmarks",
         "text": "ฝ่ายงานสินไหม",
         "url": "",
         "permissions": [],
         "items": [
           {
-            "id": "1601",
+            "id": "1701",
             "iconName": "insert_chart",
             "text": "อัพเดทเคลมออนไลน์",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiZDM4NGRlYzUtOTcyNi00N2I2LWEyMzMtZGIxMzcwNzQ1ZTU2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -285,7 +270,7 @@
             "items": []
           },
           {
-            "id": "1602",
+            "id": "1702",
             "iconName": "insert_chart",
             "text": "ติดตามเคลมคงค้าง",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiNWE0N2YwZTUtZDVhNS00Yzc1LTlmMmMtYWI5ODIyNmU1NWU3IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -293,7 +278,7 @@
             "items": []
           },
           {
-            "id": "1603",
+            "id": "1703",
             "iconName": "insert_chart",
             "text": "SMS ประเมินความพึงพอใจสินไหมออนไลน์",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiNjk1Nzc1ZGUtMjZmZi00YWE1LWEyODEtMzI2ZjU2NTM0ZjYzIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -301,7 +286,7 @@
             "items": []
           },
           {
-            "id": "1604",
+            "id": "1704",
             "iconName": "insert_chart",
             "text": "เคลมพื้นที่ สถานพยาบาล",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiYTdlMjBiMmQtMWVkNS00ZjBlLTkwZDUtYzZiNGZlODc3NjVjIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -311,14 +296,14 @@
         ]
       },
       {
-        "id": "1700",
+        "id": "1800",
         "iconName": "bookmarks",
         "text": "ฝ่ายงานประกันสุขภาพ",
         "url": "",
         "permissions": [],
         "items": [
           {
-            "id": "1701",
+            "id": "1801",
             "iconName": "insert_chart",
             "text": "ติดตามสถานะ New App",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMmY2MTZhMGMtYzI4ZC00NGM4LTk2ZTgtMzAzYTg1ZDBkODViIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D&pageName=ReportSection",
@@ -328,14 +313,14 @@
         ]
       },
       {
-        "id": "1800",
+        "id": "1900",
         "iconName": "bookmarks",
         "text": "ฝ่ายงานรับเบี้ยประกัน",
         "url": "",
         "permissions": [],
         "items": [
           {
-            "id": "1801",
+            "id": "1901",
             "iconName": "insert_chart",
             "text": "ติดตาม App รอรับชำระ PH&MP",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiNDc4MTI1MWQtN2Q2My00OWE3LTk4NWQtOTVhZDBmOTc2MzIxIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -343,7 +328,7 @@
             "items": []
           },
           {
-            "id": "1802",
+            "id": "1902",
             "iconName": "insert_chart",
             "text": "Fee For Agent",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiZjVhNzYxNTQtZjczOC00ZmJmLWE1YzktNWU5MWY3YTA5YzY4IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -351,7 +336,7 @@
             "items": []
           },
           {
-            "id": "1803",
+            "id": "1903",
             "iconName": "insert_chart",
             "text": "Dashboard ขึ้นจัดเก็บรายปี",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiOTQ4MmE3NTMtYWY2Ny00N2I3LWE1ODQtMWVjY2VhY2Y0ZjRmIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -361,14 +346,14 @@
         ]
       },
       {
-        "id": "1900",
+        "id": "11000",
         "iconName": "bookmarks",
         "text": "ฝ่ายงานคัดกรอง",
         "url": "",
         "permissions": [],
         "items": [
           {
-            "id": "1901",
+            "id": "11001",
             "iconName": "insert_chart",
             "text": "ผลการคัดกรองสาขา",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMWZmNzY1ZjgtM2E5Yy00NDk2LWExNDctZjIyYjcyOTY2OGM2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -376,7 +361,7 @@
             "items": []
           },
           {
-            "id": "1902",
+            "id": "11002",
             "iconName": "insert_chart",
             "text": "ผลการคัดกรอง QC",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiZWYyNDZkMjgtODlhYi00NDI4LTlkMjEtMTU0MGZmYjlkMWM3IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -384,7 +369,7 @@
             "items": []
           },
           {
-            "id": "1903",
+            "id": "11003",
             "iconName": "insert_chart",
             "text": "เครดิตคัดกรอง QC",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiYTA1MWQwNWYtZTE1NS00MmZkLWFmOTktZGY5ZGJiODgyYmRjIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -394,14 +379,14 @@
         ]
       },
       {
-        "id": "11000",
+        "id": "11100",
         "iconName": "bookmarks",
         "text": "ติดตามงานด้านอื่นๆ",
         "url": "",
         "permissions": [],
         "items": [
           {
-            "id": "11001",
+            "id": "11101",
             "iconName": "insert_chart",
             "text": "ผล Login Line OA",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMTM1ZmVhZWQtZjgzNC00NWRiLWI1NWEtYjNmMzA3N2MxZTAxIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -409,7 +394,7 @@
             "items": []
           },
           {
-            "id": "11002",
+            "id": "11102",
             "iconName": "insert_chart",
             "text": "ผลลงทะเบียน Line OA ผู้ชำระเบี้ย",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiZjg2YTRiOTEtYzlmNC00ZDhkLWFjYWQtOWZiYzczMTM0NzY5IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -417,7 +402,7 @@
             "items": []
           },
           {
-            "id": "11003",
+            "id": "11103",
             "iconName": "insert_chart",
             "text": "ผลงาน New App สาขาในพื้นที่",
             "url": "https://app.powerbi.com/view?r=eyJrIjoiMzM5NmE3OGYtMmEyOC00MzBiLTg4MTctN2M1ZGJmZjQzY2M5IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
@@ -748,14 +733,14 @@
   {
     "id": "9000",
     "iconName": "groups",
-    "text": "FCNP",
+    "text": "ทีมกองหลัง",
     "url": "",
     "permissions": [],
     "items": [
       {
         "id": "9100",
         "iconName": "insert_chart",
-        "text": "ผลงาน New App FCNP",
+        "text": "ผลงาน New App กองหลัง",
         "url": "https://app.powerbi.com/view?r=eyJrIjoiODc1ZDA1MTgtNTBkOC00ODVjLTk3ZWEtYTBjMWEzMmE3ZjkzIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
         "permissions": [],
         "items": []
@@ -763,7 +748,7 @@
       {
         "id": "9200",
         "iconName": "insert_chart",
-        "text": "ผลการยกเลิก FCNP",
+        "text": "ผลการยกเลิก กองหลัง",
         "url": "https://app.powerbi.com/view?r=eyJrIjoiMzk2ZjU2ZWUtNDYwYi00ODFlLWE3N2ItNThiNmQ4OTQ3ZDUyIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
         "permissions": [],
         "items": []
@@ -771,7 +756,7 @@
       {
         "id": "9300",
         "iconName": "insert_chart",
-        "text": "Balance Growth FCNP",
+        "text": "Balance Growth กองหลัง",
         "url": "https://app.powerbi.com/view?r=eyJrIjoiOGFhM2YwMmEtNDhhYS00NDliLTkxNGQtYjBiZTBmNWRiZWFkIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
         "permissions": [],
         "items": []
@@ -779,7 +764,7 @@
       {
         "id": "9400",
         "iconName": "insert_chart",
-        "text": "การหักเบี้ยในระบบ FCNP",
+        "text": "การหักเบี้ยในระบบ กองหลัง",
         "url": "https://app.powerbi.com/view?r=eyJrIjoiZThkZjUzOWMtNjE1OS00ODUyLWEzZTMtZTU1M2M3ZDA3YWRjIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
         "permissions": [],
         "items": []
@@ -787,7 +772,7 @@
       {
         "id": "9500",
         "iconName": "insert_chart",
-        "text": "การขึ้นจัดเก็บ FCNP",
+        "text": "การขึ้นจัดเก็บ กองหลัง",
         "url": "https://app.powerbi.com/view?r=eyJrIjoiMTBhYTMyMmYtNzRmMS00MGZjLWEzODMtYTBjNTA4NjQ3NzQ2IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
         "permissions": [],
         "items": []
@@ -795,7 +780,7 @@
       {
         "id": "9600",
         "iconName": "insert_chart",
-        "text": "ผลการคัดกรอง FCNP",
+        "text": "ผลการคัดกรอง กองหลัง",
         "url": "https://app.powerbi.com/view?r=eyJrIjoiOTE2OTkzZTMtMGRkNS00NWM0LTlmMjgtOTg3Y2Q1NmE1ZjJiIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
         "permissions": [],
         "items": []
@@ -956,6 +941,49 @@
         "iconName": "insert_chart",
         "text": "Claim Motor",
         "url": "https://app.powerbi.com/view?r=eyJrIjoiYjZmODBhY2UtZGRhYS00OTE4LTk5ZjktYmE4YjQwMWEyYTg1IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+        "permissions": [],
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "15000",
+    "iconName": "groups",
+    "text": "Ranking ABCD",
+    "url": "",
+    "permissions": [
+      "powerbi_api:group0"
+    ],
+    "items": [
+      {
+        "id": "15100",
+        "iconName": "insert_chart",
+        "text": "กองหน้า",
+        "url": "https://app.powerbi.com/view?r=eyJrIjoiMDFmNTg4YzctZjQ3Yy00ZTQxLWI4MmEtNTZmMDk5YzEyMjkxIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+        "permissions": [],
+        "items": []
+      },
+      {
+        "id": "15200",
+        "iconName": "insert_chart",
+        "text": "กองกลางรุก",
+        "url": "https://app.powerbi.com/view?r=eyJrIjoiZmMwZjU4MzEtOGY0NC00NGU4LTkzYTMtNzY2ZGY5OWEzY2Y3IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+        "permissions": [],
+        "items": []
+      },
+      {
+        "id": "15300",
+        "iconName": "insert_chart",
+        "text": "กองกลางรับ",
+        "url": "https://app.powerbi.com/view?r=eyJrIjoiMDNlZWU5MDItYjE4Yi00ZGM1LWEyZmYtZjI3MjllNzUyZDQ0IiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
+        "permissions": [],
+        "items": []
+      },
+      {
+        "id": "15400",
+        "iconName": "insert_chart",
+        "text": "กองหลัง",
+        "url": "https://app.powerbi.com/view?r=eyJrIjoiY2Y4NThlODUtMTFhNy00YWIwLTgxNmQtMzVhNDlkM2Q2NTRlIiwidCI6IjJiNWFhNThlLTA0M2MtNGNhZi05OWFkLWVhYWRhMmVmN2RlZiIsImMiOjEwfQ%3D%3D",
         "permissions": [],
         "items": []
       }
